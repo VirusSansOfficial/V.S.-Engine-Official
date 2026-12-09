@@ -1,0 +1,46 @@
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle build directories and caches
+.gradle/
+build/
+app/build/
+
+# Local configuration file (SDK path, etc.)
+local.properties
+
+# Android Studio / IntelliJ / AndroidIDE
+*.iml
+.idea/
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystore files (Keep signing keys private!)
+*.jks
+*.keystore
+
+# Proguard / R8
+proguard/
+
+# Log Files
+*.log
+
+# OS-specific files
+.DS_Store
+Thumbs.db
